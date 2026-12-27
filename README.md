@@ -30,4 +30,5 @@ Use it to decorate your beautiful Christmas tree!
 | U2 | DIP794W45P254L1969H508Q16 | 1 | 4017 | 4,000 | 4,000 | $0.1539 | $0.1539 |
 | PCB | Circular R=50mm (D=100mm), 2-layer | 1 | FR4 PCB (1/5 pack $2) | 10,397 | 10,397 | $0.4000 | $0.4000 |
 | **Total** | | **28** | | | **32,097** | | **$1.2349** |
+
 **Total:** only $1-$2 for each board
